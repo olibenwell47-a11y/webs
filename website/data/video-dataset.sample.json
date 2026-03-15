@@ -1,0 +1,16 @@
+[
+  {
+    "artist": "Coldplay",
+    "track": "Yellow",
+    "youtubeVideoId": "yKNxeF4KMsY",
+    "source": "seed-manual",
+    "confidence": 0.99
+  },
+  {
+    "artist": "Adele",
+    "track": "Hello",
+    "youtubeVideoId": "YQHsXMglC9A",
+    "source": "seed-manual",
+    "confidence": 0.99
+  }
+]
